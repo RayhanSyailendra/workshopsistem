@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Create Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dashboard">
+  <div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+      <h2>Admin</h2>
+      <div class="nav" onclick="goDashboard()">Dashboard</div>
+      <div class="nav logout" onclick="logout()">Logout</div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+      <div class="main-header">
+        <h1>Create Registration</h1>
+      </div>
+
+      <!-- IMPORTANT: FORM -->
+      <form id="createForm">
+        <input id="workshopName" placeholder="Workshop Name" required />
+        <input id="participantName" placeholder="Participant Name" required />
+        <input id="participantEmail" placeholder="Participant Email" required />
+        <button class="primary" type="submit">Create</button>
+      </form>
+
+    </div>
+  </div>
+
+  <script src="create.js"></script>
+</body>
+</html>

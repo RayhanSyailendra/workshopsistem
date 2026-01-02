@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Workshop</h2>
+    <button class="nav-btn" onclick="goDashboard()">Dashboard</button>
+    <button class="nav-btn" onclick="logout()">Logout</button>
+  </aside>
+
+  <main class="content">
+    <h1>Edit Registration</h1>
+
+    <input id="workshop" placeholder="Workshop Name" />
+    <input id="name" placeholder="Participant Name" />
+    <input id="email" placeholder="Participant Email" />
+
+    <div class="actions">
+      <button onclick="update()">Update</button>
+      <button class="secondary" onclick="goBack()">Back</button>
+    </div>
+  </main>
+</div>
+
+<script src="edit.js"></script>
+</body>
+</html>

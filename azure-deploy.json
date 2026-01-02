@@ -1,0 +1,66 @@
+{
+  "location": "southeastasia",
+  "properties": {
+    "osType": "Linux",
+
+    "containers": [
+      {
+        "name": "gateway",
+        "properties": {
+          "image": "workshopacr17.azurecr.io/gateway:latest",
+          "ports": [
+            { "port": 3000 }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": 1,
+              "memoryInGB": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "auth-service",
+        "properties": {
+          "image": "workshopacr17.azurecr.io/auth-service:latest",
+          "resources": {
+            "requests": {
+              "cpu": 1,
+              "memoryInGB": 1
+            }
+          }
+        }
+      },
+      {
+        "name": "workshop-service",
+        "properties": {
+          "image": "workshopacr17.azurecr.io/workshop-service:latest",
+          "resources": {
+            "requests": {
+              "cpu": 1,
+              "memoryInGB": 1
+            }
+          }
+        }
+      }
+    ],
+
+    "ipAddress": {
+      "type": "Public",
+      "ports": [
+        {
+          "protocol": "tcp",
+          "port": 3000
+        }
+      ]
+    },
+
+    "imageRegistryCredentials": [
+      {
+        "server": "workshopacr17.azurecr.io",
+        "username": "workshopacr17",
+        "password": "SbroUHJpLpIQppkarmuChPszJJSnRzTQnmu/iQRKLL+ACRDB+NP3"
+      }
+    ]
+  }
+}

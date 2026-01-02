@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard">
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Workshop</h2>
+    <button onclick="goDashboard()">Dashboard</button>
+    <button onclick="logout()">Logout</button>
+  </aside>
+
+  <main class="content">
+    <div class="topbar">
+      <h1 id="roleTitle">Dashboard</h1>
+      <button id="createBtn" class="hidden" onclick="goCreate()">Create</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Workshop</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="data"></tbody>
+    </table>
+  </main>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>
